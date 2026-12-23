@@ -1,0 +1,13 @@
+# Never commit secrets or signing material other than the keystore itself
+*.properties
+keystore.properties
+*.env
+.env*
+*.pw
+*.txt.password
+passwords*
+secrets*
+*.p12
+*.pem
+*.key
+id_rsa*
